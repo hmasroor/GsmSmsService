@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GsmSmsService", "GsmSmsService\GsmSmsService.csproj", "{0DC4AE6D-B599-4FFB-A2DE-F3289FD352BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GsmSmsServiceTester", "GsmSmsServiceTester\GsmSmsServiceTester.csproj", "{1E004444-7F8C-49D2-8503-F2B03871AF26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DC4AE6D-B599-4FFB-A2DE-F3289FD352BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DC4AE6D-B599-4FFB-A2DE-F3289FD352BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DC4AE6D-B599-4FFB-A2DE-F3289FD352BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DC4AE6D-B599-4FFB-A2DE-F3289FD352BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E004444-7F8C-49D2-8503-F2B03871AF26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E004444-7F8C-49D2-8503-F2B03871AF26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E004444-7F8C-49D2-8503-F2B03871AF26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E004444-7F8C-49D2-8503-F2B03871AF26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D2F64EE-6AFB-465A-96AC-B04858818E96}
+	EndGlobalSection
+EndGlobal
